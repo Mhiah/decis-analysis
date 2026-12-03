@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-11-19T20:00:42.884720+00:00",
+  "created_at": "2026-12-03T17:02:46.050411+00:00",
   "synthetic": false,
-  "replay_count": 57,
+  "replay_count": 58,
   "trade_count": 0,
   "execution_validated": false,
   "replays": [
@@ -77013,6 +77013,1462 @@
       "first_observed_return": 0.00480996688219526,
       "horizon_observed_return": -0.012182621037691077,
       "fixed_hold_close_to_close_return": -0.01691124538962574,
+      "trade_generated": false,
+      "execution_validated": false,
+      "trade_blockers": [
+        "SURPRISE_NOT_AVAILABLE"
+      ],
+      "limitations": [
+        "CANDLE_CLOSE_PROXY_NOT_MIDPOINT",
+        "NO_HISTORICAL_BID_ASK",
+        "NO_CALIBRATED_IMPACT_CURVE",
+        "SMALL_EVENT_SAMPLE"
+      ]
+    },
+    {
+      "event_id": "sec-0001108524-26-000258",
+      "token_symbol": "RCRMUSDT",
+      "event_direction": "neutral",
+      "event_magnitude_fraction": 0.0,
+      "published_at": "2026-12-02T21:06:37+00:00",
+      "decision_available_at": "2026-12-02T21:09:52+00:00",
+      "horizon_minutes": 180,
+      "baseline": {
+        "timestamp_ms": 1796245500000,
+        "timestamp_utc": "2026-12-02T21:05:00+00:00",
+        "session": "after_hours",
+        "open": "174",
+        "high": "174.89",
+        "low": "172",
+        "close": "172.49",
+        "base_volume": "166760.463659",
+        "quote_turnover": "28921967.6063277378"
+      },
+      "baseline_price_kind": "candle_close_proxy",
+      "observations": [
+        {
+          "candle_timestamp_ms": 1796245740000,
+          "available_at_ms": 1796245800000,
+          "elapsed_minutes": 3.3833333333333333,
+          "close": 171.37,
+          "observed_return": -0.006493130036523853,
+          "base_volume": "133773.714199"
+        },
+        {
+          "candle_timestamp_ms": 1796245800000,
+          "available_at_ms": 1796245860000,
+          "elapsed_minutes": 4.383333333333334,
+          "close": 171.95,
+          "observed_return": -0.003130616267609798,
+          "base_volume": "61203.69136"
+        },
+        {
+          "candle_timestamp_ms": 1796245860000,
+          "available_at_ms": 1796245920000,
+          "elapsed_minutes": 5.383333333333334,
+          "close": 169.7,
+          "observed_return": -0.01617485071598368,
+          "base_volume": "191195.039199"
+        },
+        {
+          "candle_timestamp_ms": 1796245920000,
+          "available_at_ms": 1796245980000,
+          "elapsed_minutes": 6.383333333333334,
+          "close": 170.8857,
+          "observed_return": -0.009300829033567104,
+          "base_volume": "121378"
+        },
+        {
+          "candle_timestamp_ms": 1796245980000,
+          "available_at_ms": 1796246040000,
+          "elapsed_minutes": 7.383333333333334,
+          "close": 170.58,
+          "observed_return": -0.011073105687286144,
+          "base_volume": "109340.3329"
+        },
+        {
+          "candle_timestamp_ms": 1796246040000,
+          "available_at_ms": 1796246100000,
+          "elapsed_minutes": 8.383333333333333,
+          "close": 170.5917,
+          "observed_return": -0.01100527566815468,
+          "base_volume": "58867.59949"
+        },
+        {
+          "candle_timestamp_ms": 1796246100000,
+          "available_at_ms": 1796246160000,
+          "elapsed_minutes": 9.383333333333333,
+          "close": 172.2535,
+          "observed_return": -0.0013710939764624008,
+          "base_volume": "84555.827781"
+        },
+        {
+          "candle_timestamp_ms": 1796246160000,
+          "available_at_ms": 1796246220000,
+          "elapsed_minutes": 10.383333333333333,
+          "close": 172.0,
+          "observed_return": -0.002840744390979255,
+          "base_volume": "102061.97061"
+        },
+        {
+          "candle_timestamp_ms": 1796246220000,
+          "available_at_ms": 1796246280000,
+          "elapsed_minutes": 11.383333333333333,
+          "close": 172.46,
+          "observed_return": -0.00017392312597830362,
+          "base_volume": "53289.079872"
+        },
+        {
+          "candle_timestamp_ms": 1796246280000,
+          "available_at_ms": 1796246340000,
+          "elapsed_minutes": 12.383333333333333,
+          "close": 171.3251,
+          "observed_return": -0.006753434981738193,
+          "base_volume": "115694.639998"
+        },
+        {
+          "candle_timestamp_ms": 1796246340000,
+          "available_at_ms": 1796246400000,
+          "elapsed_minutes": 13.383333333333333,
+          "close": 171.7077,
+          "observed_return": -0.0045353353817614295,
+          "base_volume": "38799.30909"
+        },
+        {
+          "candle_timestamp_ms": 1796246400000,
+          "available_at_ms": 1796246460000,
+          "elapsed_minutes": 14.383333333333333,
+          "close": 172.8,
+          "observed_return": 0.0017972056351092114,
+          "base_volume": "52922"
+        },
+        {
+          "candle_timestamp_ms": 1796246460000,
+          "available_at_ms": 1796246520000,
+          "elapsed_minutes": 15.383333333333333,
+          "close": 172.65,
+          "observed_return": 0.0009275900052176933,
+          "base_volume": "21529.51288"
+        },
+        {
+          "candle_timestamp_ms": 1796246520000,
+          "available_at_ms": 1796246580000,
+          "elapsed_minutes": 16.383333333333333,
+          "close": 172.2452,
+          "observed_return": -0.001419212707983064,
+          "base_volume": "24113.02249"
+        },
+        {
+          "candle_timestamp_ms": 1796246580000,
+          "available_at_ms": 1796246640000,
+          "elapsed_minutes": 17.383333333333333,
+          "close": 172.7445,
+          "observed_return": 0.0014754478520493386,
+          "base_volume": "47066"
+        },
+        {
+          "candle_timestamp_ms": 1796246640000,
+          "available_at_ms": 1796246700000,
+          "elapsed_minutes": 18.383333333333333,
+          "close": 174.32,
+          "observed_return": 0.010609310684677187,
+          "base_volume": "81555"
+        },
+        {
+          "candle_timestamp_ms": 1796246700000,
+          "available_at_ms": 1796246760000,
+          "elapsed_minutes": 19.383333333333333,
+          "close": 173.78,
+          "observed_return": 0.0074786944170675,
+          "base_volume": "50999.02294"
+        },
+        {
+          "candle_timestamp_ms": 1796246760000,
+          "available_at_ms": 1796246820000,
+          "elapsed_minutes": 20.383333333333333,
+          "close": 174.0,
+          "observed_return": 0.008754130674242022,
+          "base_volume": "31873.1"
+        },
+        {
+          "candle_timestamp_ms": 1796246820000,
+          "available_at_ms": 1796246880000,
+          "elapsed_minutes": 21.383333333333333,
+          "close": 173.78,
+          "observed_return": 0.0074786944170675,
+          "base_volume": "21166.417259"
+        },
+        {
+          "candle_timestamp_ms": 1796246880000,
+          "available_at_ms": 1796246940000,
+          "elapsed_minutes": 22.383333333333333,
+          "close": 173.75,
+          "observed_return": 0.007304771291089196,
+          "base_volume": "26493.70797"
+        },
+        {
+          "candle_timestamp_ms": 1796246940000,
+          "available_at_ms": 1796247000000,
+          "elapsed_minutes": 23.383333333333333,
+          "close": 174.08,
+          "observed_return": 0.009217925676850758,
+          "base_volume": "45406.830602"
+        },
+        {
+          "candle_timestamp_ms": 1796247000000,
+          "available_at_ms": 1796247060000,
+          "elapsed_minutes": 24.383333333333333,
+          "close": 173.83,
+          "observed_return": 0.007768566293698154,
+          "base_volume": "30434.675807"
+        },
+        {
+          "candle_timestamp_ms": 1796247060000,
+          "available_at_ms": 1796247120000,
+          "elapsed_minutes": 25.383333333333333,
+          "close": 173.4,
+          "observed_return": 0.005275668154675506,
+          "base_volume": "32417"
+        },
+        {
+          "candle_timestamp_ms": 1796247120000,
+          "available_at_ms": 1796247180000,
+          "elapsed_minutes": 26.383333333333333,
+          "close": 173.2475,
+          "observed_return": 0.004391558930952444,
+          "base_volume": "20915.105715"
+        },
+        {
+          "candle_timestamp_ms": 1796247180000,
+          "available_at_ms": 1796247240000,
+          "elapsed_minutes": 27.383333333333333,
+          "close": 174.0,
+          "observed_return": 0.008754130674242022,
+          "base_volume": "47208.884317"
+        },
+        {
+          "candle_timestamp_ms": 1796247240000,
+          "available_at_ms": 1796247300000,
+          "elapsed_minutes": 28.383333333333333,
+          "close": 174.4603,
+          "observed_return": 0.01142269117050243,
+          "base_volume": "34116.179"
+        },
+        {
+          "candle_timestamp_ms": 1796247300000,
+          "available_at_ms": 1796247360000,
+          "elapsed_minutes": 29.383333333333333,
+          "close": 174.9,
+          "observed_return": 0.013971824453591575,
+          "base_volume": "42207.4354"
+        },
+        {
+          "candle_timestamp_ms": 1796247360000,
+          "available_at_ms": 1796247420000,
+          "elapsed_minutes": 30.383333333333333,
+          "close": 174.51,
+          "observed_return": 0.011710823815873184,
+          "base_volume": "22876.45721"
+        },
+        {
+          "candle_timestamp_ms": 1796247420000,
+          "available_at_ms": 1796247480000,
+          "elapsed_minutes": 31.383333333333333,
+          "close": 174.765,
+          "observed_return": 0.013189170386688875,
+          "base_volume": "14675.44778"
+        },
+        {
+          "candle_timestamp_ms": 1796247480000,
+          "available_at_ms": 1796247540000,
+          "elapsed_minutes": 32.38333333333333,
+          "close": 176.47,
+          "observed_return": 0.023073801379789982,
+          "base_volume": "76059"
+        },
+        {
+          "candle_timestamp_ms": 1796247540000,
+          "available_at_ms": 1796247600000,
+          "elapsed_minutes": 33.38333333333333,
+          "close": 175.36,
+          "observed_return": 0.016638645718592304,
+          "base_volume": "32911"
+        },
+        {
+          "candle_timestamp_ms": 1796247600000,
+          "available_at_ms": 1796247660000,
+          "elapsed_minutes": 34.38333333333333,
+          "close": 175.25,
+          "observed_return": 0.016000927590005265,
+          "base_volume": "20774.259202"
+        },
+        {
+          "candle_timestamp_ms": 1796247660000,
+          "available_at_ms": 1796247720000,
+          "elapsed_minutes": 35.38333333333333,
+          "close": 175.819,
+          "observed_return": 0.01929966954606055,
+          "base_volume": "21159.03311"
+        },
+        {
+          "candle_timestamp_ms": 1796247720000,
+          "available_at_ms": 1796247780000,
+          "elapsed_minutes": 36.38333333333333,
+          "close": 175.05,
+          "observed_return": 0.014841440083483093,
+          "base_volume": "25363.25"
+        },
+        {
+          "candle_timestamp_ms": 1796247780000,
+          "available_at_ms": 1796247840000,
+          "elapsed_minutes": 37.38333333333333,
+          "close": 173.979,
+          "observed_return": 0.008632384486057187,
+          "base_volume": "40825.726557"
+        },
+        {
+          "candle_timestamp_ms": 1796247840000,
+          "available_at_ms": 1796247900000,
+          "elapsed_minutes": 38.38333333333333,
+          "close": 174.7602,
+          "observed_return": 0.013161342686532462,
+          "base_volume": "12348"
+        },
+        {
+          "candle_timestamp_ms": 1796247900000,
+          "available_at_ms": 1796247960000,
+          "elapsed_minutes": 39.38333333333333,
+          "close": 174.68,
+          "observed_return": 0.012696388196417274,
+          "base_volume": "22547.04599"
+        },
+        {
+          "candle_timestamp_ms": 1796247960000,
+          "available_at_ms": 1796248020000,
+          "elapsed_minutes": 40.38333333333333,
+          "close": 174.9,
+          "observed_return": 0.013971824453591575,
+          "base_volume": "13986"
+        },
+        {
+          "candle_timestamp_ms": 1796248020000,
+          "available_at_ms": 1796248080000,
+          "elapsed_minutes": 41.38333333333333,
+          "close": 173.78,
+          "observed_return": 0.0074786944170675,
+          "base_volume": "25973.152996"
+        },
+        {
+          "candle_timestamp_ms": 1796248080000,
+          "available_at_ms": 1796248140000,
+          "elapsed_minutes": 42.38333333333333,
+          "close": 174.05,
+          "observed_return": 0.009044002550872454,
+          "base_volume": "17124.984435"
+        },
+        {
+          "candle_timestamp_ms": 1796248140000,
+          "available_at_ms": 1796248200000,
+          "elapsed_minutes": 43.38333333333333,
+          "close": 174.0,
+          "observed_return": 0.008754130674242022,
+          "base_volume": "19572.6759"
+        },
+        {
+          "candle_timestamp_ms": 1796248200000,
+          "available_at_ms": 1796248260000,
+          "elapsed_minutes": 44.38333333333333,
+          "close": 173.72,
+          "observed_return": 0.007130848165110892,
+          "base_volume": "16991.146772"
+        },
+        {
+          "candle_timestamp_ms": 1796248260000,
+          "available_at_ms": 1796248320000,
+          "elapsed_minutes": 45.38333333333333,
+          "close": 173.9952,
+          "observed_return": 0.008726302974085387,
+          "base_volume": "10497.02276"
+        },
+        {
+          "candle_timestamp_ms": 1796248320000,
+          "available_at_ms": 1796248380000,
+          "elapsed_minutes": 46.38333333333333,
+          "close": 173.5,
+          "observed_return": 0.005855411907936592,
+          "base_volume": "9771"
+        },
+        {
+          "candle_timestamp_ms": 1796248380000,
+          "available_at_ms": 1796248440000,
+          "elapsed_minutes": 47.38333333333333,
+          "close": 173.5,
+          "observed_return": 0.005855411907936592,
+          "base_volume": "16427"
+        },
+        {
+          "candle_timestamp_ms": 1796248440000,
+          "available_at_ms": 1796248500000,
+          "elapsed_minutes": 48.38333333333333,
+          "close": 173.3141,
+          "observed_return": 0.004777668270624202,
+          "base_volume": "31337.329"
+        },
+        {
+          "candle_timestamp_ms": 1796248500000,
+          "available_at_ms": 1796248560000,
+          "elapsed_minutes": 49.38333333333333,
+          "close": 173.42,
+          "observed_return": 0.005391616905327634,
+          "base_volume": "10940"
+        },
+        {
+          "candle_timestamp_ms": 1796248560000,
+          "available_at_ms": 1796248620000,
+          "elapsed_minutes": 50.38333333333333,
+          "close": 172.41,
+          "observed_return": -0.0004637950026089577,
+          "base_volume": "37470.557059"
+        },
+        {
+          "candle_timestamp_ms": 1796248620000,
+          "available_at_ms": 1796248680000,
+          "elapsed_minutes": 51.38333333333333,
+          "close": 172.44,
+          "observed_return": -0.00028987187663054303,
+          "base_volume": "16502"
+        },
+        {
+          "candle_timestamp_ms": 1796248680000,
+          "available_at_ms": 1796248740000,
+          "elapsed_minutes": 52.38333333333333,
+          "close": 172.89,
+          "observed_return": 0.0023189750130441222,
+          "base_volume": "6906"
+        },
+        {
+          "candle_timestamp_ms": 1796248740000,
+          "available_at_ms": 1796248800000,
+          "elapsed_minutes": 53.38333333333333,
+          "close": 172.8938,
+          "observed_return": 0.002341005275668051,
+          "base_volume": "21009.068134"
+        },
+        {
+          "candle_timestamp_ms": 1796248800000,
+          "available_at_ms": 1796248860000,
+          "elapsed_minutes": 54.38333333333333,
+          "close": 172.75,
+          "observed_return": 0.0015073337584787794,
+          "base_volume": "18876"
+        },
+        {
+          "candle_timestamp_ms": 1796248860000,
+          "available_at_ms": 1796248920000,
+          "elapsed_minutes": 55.38333333333333,
+          "close": 172.4,
+          "observed_return": -0.0005217693779350219,
+          "base_volume": "10144.498948"
+        },
+        {
+          "candle_timestamp_ms": 1796248920000,
+          "available_at_ms": 1796248980000,
+          "elapsed_minutes": 56.38333333333333,
+          "close": 172.25,
+          "observed_return": -0.00139138500782654,
+          "base_volume": "34053.917645"
+        },
+        {
+          "candle_timestamp_ms": 1796248980000,
+          "available_at_ms": 1796249040000,
+          "elapsed_minutes": 57.38333333333333,
+          "close": 173.35,
+          "observed_return": 0.004985796278045074,
+          "base_volume": "7087"
+        },
+        {
+          "candle_timestamp_ms": 1796249040000,
+          "available_at_ms": 1796249100000,
+          "elapsed_minutes": 58.38333333333333,
+          "close": 173.25,
+          "observed_return": 0.004406052524783988,
+          "base_volume": "12505"
+        },
+        {
+          "candle_timestamp_ms": 1796249100000,
+          "available_at_ms": 1796249160000,
+          "elapsed_minutes": 59.38333333333333,
+          "close": 173.2386,
+          "observed_return": 0.004339961736912201,
+          "base_volume": "11545.010202"
+        },
+        {
+          "candle_timestamp_ms": 1796249160000,
+          "available_at_ms": 1796249220000,
+          "elapsed_minutes": 60.38333333333333,
+          "close": 173.42,
+          "observed_return": 0.005391616905327634,
+          "base_volume": "29027.005763"
+        },
+        {
+          "candle_timestamp_ms": 1796249220000,
+          "available_at_ms": 1796249280000,
+          "elapsed_minutes": 61.38333333333333,
+          "close": 172.89,
+          "observed_return": 0.0023189750130441222,
+          "base_volume": "12252"
+        },
+        {
+          "candle_timestamp_ms": 1796249280000,
+          "available_at_ms": 1796249340000,
+          "elapsed_minutes": 62.38333333333333,
+          "close": 172.99,
+          "observed_return": 0.0028987187663052083,
+          "base_volume": "9713"
+        },
+        {
+          "candle_timestamp_ms": 1796249340000,
+          "available_at_ms": 1796249400000,
+          "elapsed_minutes": 63.38333333333333,
+          "close": 172.75,
+          "observed_return": 0.0015073337584787794,
+          "base_volume": "13928"
+        },
+        {
+          "candle_timestamp_ms": 1796249400000,
+          "available_at_ms": 1796249460000,
+          "elapsed_minutes": 64.38333333333334,
+          "close": 172.68,
+          "observed_return": 0.001101513131195997,
+          "base_volume": "21602"
+        },
+        {
+          "candle_timestamp_ms": 1796249460000,
+          "available_at_ms": 1796249520000,
+          "elapsed_minutes": 65.38333333333334,
+          "close": 172.4491,
+          "observed_return": -0.00023711519508384793,
+          "base_volume": "10028.478462"
+        },
+        {
+          "candle_timestamp_ms": 1796249520000,
+          "available_at_ms": 1796249580000,
+          "elapsed_minutes": 66.38333333333334,
+          "close": 173.25,
+          "observed_return": 0.004406052524783988,
+          "base_volume": "7562"
+        },
+        {
+          "candle_timestamp_ms": 1796249580000,
+          "available_at_ms": 1796249640000,
+          "elapsed_minutes": 67.38333333333334,
+          "close": 172.72,
+          "observed_return": 0.0013334106325004758,
+          "base_volume": "13896.187784"
+        },
+        {
+          "candle_timestamp_ms": 1796249640000,
+          "available_at_ms": 1796249700000,
+          "elapsed_minutes": 68.38333333333334,
+          "close": 172.2,
+          "observed_return": -0.001681256884457194,
+          "base_volume": "8787"
+        },
+        {
+          "candle_timestamp_ms": 1796249700000,
+          "available_at_ms": 1796249760000,
+          "elapsed_minutes": 69.38333333333334,
+          "close": 172.75,
+          "observed_return": 0.0015073337584787794,
+          "base_volume": "3449.606032"
+        },
+        {
+          "candle_timestamp_ms": 1796249760000,
+          "available_at_ms": 1796249820000,
+          "elapsed_minutes": 70.38333333333334,
+          "close": 172.41,
+          "observed_return": -0.0004637950026089577,
+          "base_volume": "13681.171546"
+        },
+        {
+          "candle_timestamp_ms": 1796249820000,
+          "available_at_ms": 1796249880000,
+          "elapsed_minutes": 71.38333333333334,
+          "close": 171.88,
+          "observed_return": -0.0035364368948925806,
+          "base_volume": "24005"
+        },
+        {
+          "candle_timestamp_ms": 1796249880000,
+          "available_at_ms": 1796249940000,
+          "elapsed_minutes": 72.38333333333334,
+          "close": 172.4759,
+          "observed_return": -8.174386920989374e-05,
+          "base_volume": "3750.347487"
+        },
+        {
+          "candle_timestamp_ms": 1796249940000,
+          "available_at_ms": 1796250000000,
+          "elapsed_minutes": 73.38333333333334,
+          "close": 172.08,
+          "observed_return": -0.0023769493883702975,
+          "base_volume": "17320"
+        },
+        {
+          "candle_timestamp_ms": 1796250000000,
+          "available_at_ms": 1796250060000,
+          "elapsed_minutes": 74.38333333333334,
+          "close": 172.05,
+          "observed_return": -0.002550872514348601,
+          "base_volume": "8506.029061"
+        },
+        {
+          "candle_timestamp_ms": 1796250060000,
+          "available_at_ms": 1796250120000,
+          "elapsed_minutes": 75.38333333333334,
+          "close": 171.5298,
+          "observed_return": -0.005566699518812723,
+          "base_volume": "13578.434715"
+        },
+        {
+          "candle_timestamp_ms": 1796250120000,
+          "available_at_ms": 1796250180000,
+          "elapsed_minutes": 76.38333333333334,
+          "close": 171.51,
+          "observed_return": -0.00568148878195851,
+          "base_volume": "29781.297303"
+        },
+        {
+          "candle_timestamp_ms": 1796250180000,
+          "available_at_ms": 1796250240000,
+          "elapsed_minutes": 77.38333333333334,
+          "close": 171.64,
+          "observed_return": -0.004927821902719121,
+          "base_volume": "9359.253611"
+        },
+        {
+          "candle_timestamp_ms": 1796250240000,
+          "available_at_ms": 1796250300000,
+          "elapsed_minutes": 78.38333333333334,
+          "close": 171.57,
+          "observed_return": -0.005333642530001792,
+          "base_volume": "9817.116284"
+        },
+        {
+          "candle_timestamp_ms": 1796250300000,
+          "available_at_ms": 1796250360000,
+          "elapsed_minutes": 79.38333333333334,
+          "close": 171.5789,
+          "observed_return": -0.005282045335961549,
+          "base_volume": "20485"
+        },
+        {
+          "candle_timestamp_ms": 1796250360000,
+          "available_at_ms": 1796250420000,
+          "elapsed_minutes": 80.38333333333334,
+          "close": 172.0,
+          "observed_return": -0.002840744390979255,
+          "base_volume": "4290"
+        },
+        {
+          "candle_timestamp_ms": 1796250420000,
+          "available_at_ms": 1796250480000,
+          "elapsed_minutes": 81.38333333333334,
+          "close": 172.13,
+          "observed_return": -0.0020870775117398654,
+          "base_volume": "6032"
+        },
+        {
+          "candle_timestamp_ms": 1796250480000,
+          "available_at_ms": 1796250540000,
+          "elapsed_minutes": 82.38333333333334,
+          "close": 172.2681,
+          "observed_return": -0.001286451388486265,
+          "base_volume": "6139"
+        },
+        {
+          "candle_timestamp_ms": 1796250540000,
+          "available_at_ms": 1796250600000,
+          "elapsed_minutes": 83.38333333333334,
+          "close": 172.3,
+          "observed_return": -0.001101513131195997,
+          "base_volume": "3280"
+        },
+        {
+          "candle_timestamp_ms": 1796250600000,
+          "available_at_ms": 1796250660000,
+          "elapsed_minutes": 84.38333333333334,
+          "close": 173.01,
+          "observed_return": 0.0030146675169573367,
+          "base_volume": "14858.586084"
+        },
+        {
+          "candle_timestamp_ms": 1796250660000,
+          "available_at_ms": 1796250720000,
+          "elapsed_minutes": 85.38333333333334,
+          "close": 172.8986,
+          "observed_return": 0.002368832975824464,
+          "base_volume": "7458.835251"
+        },
+        {
+          "candle_timestamp_ms": 1796250720000,
+          "available_at_ms": 1796250780000,
+          "elapsed_minutes": 86.38333333333334,
+          "close": 172.8,
+          "observed_return": 0.0017972056351092114,
+          "base_volume": "5425"
+        },
+        {
+          "candle_timestamp_ms": 1796250780000,
+          "available_at_ms": 1796250840000,
+          "elapsed_minutes": 87.38333333333334,
+          "close": 172.79,
+          "observed_return": 0.0017392312597830362,
+          "base_volume": "3870"
+        },
+        {
+          "candle_timestamp_ms": 1796250840000,
+          "available_at_ms": 1796250900000,
+          "elapsed_minutes": 88.38333333333334,
+          "close": 172.56,
+          "observed_return": 0.00040582062728278245,
+          "base_volume": "4677"
+        },
+        {
+          "candle_timestamp_ms": 1796250900000,
+          "available_at_ms": 1796250960000,
+          "elapsed_minutes": 89.38333333333334,
+          "close": 172.8,
+          "observed_return": 0.0017972056351092114,
+          "base_volume": "5495"
+        },
+        {
+          "candle_timestamp_ms": 1796250960000,
+          "available_at_ms": 1796251020000,
+          "elapsed_minutes": 90.38333333333334,
+          "close": 173.06,
+          "observed_return": 0.0033045393935879908,
+          "base_volume": "11683"
+        },
+        {
+          "candle_timestamp_ms": 1796251020000,
+          "available_at_ms": 1796251080000,
+          "elapsed_minutes": 91.38333333333334,
+          "close": 173.15,
+          "observed_return": 0.0038263087715229016,
+          "base_volume": "7446"
+        },
+        {
+          "candle_timestamp_ms": 1796251080000,
+          "available_at_ms": 1796251140000,
+          "elapsed_minutes": 92.38333333333334,
+          "close": 173.0,
+          "observed_return": 0.0029566931416313835,
+          "base_volume": "1887"
+        },
+        {
+          "candle_timestamp_ms": 1796251140000,
+          "available_at_ms": 1796251200000,
+          "elapsed_minutes": 93.38333333333334,
+          "close": 172.9788,
+          "observed_return": 0.0028337874659400963,
+          "base_volume": "1337"
+        },
+        {
+          "candle_timestamp_ms": 1796251200000,
+          "available_at_ms": 1796251260000,
+          "elapsed_minutes": 94.38333333333334,
+          "close": 172.9601,
+          "observed_return": 0.002725375384080353,
+          "base_volume": "2862"
+        },
+        {
+          "candle_timestamp_ms": 1796251260000,
+          "available_at_ms": 1796251320000,
+          "elapsed_minutes": 95.38333333333334,
+          "close": 172.93,
+          "observed_return": 0.002550872514348601,
+          "base_volume": "1425.5"
+        },
+        {
+          "candle_timestamp_ms": 1796251320000,
+          "available_at_ms": 1796251380000,
+          "elapsed_minutes": 96.38333333333334,
+          "close": 172.89,
+          "observed_return": 0.0023189750130441222,
+          "base_volume": "1209.117197"
+        },
+        {
+          "candle_timestamp_ms": 1796251380000,
+          "available_at_ms": 1796251440000,
+          "elapsed_minutes": 97.38333333333334,
+          "close": 173.005,
+          "observed_return": 0.002985680329294471,
+          "base_volume": "2372"
+        },
+        {
+          "candle_timestamp_ms": 1796251440000,
+          "available_at_ms": 1796251500000,
+          "elapsed_minutes": 98.38333333333334,
+          "close": 172.57,
+          "observed_return": 0.00046379500260873563,
+          "base_volume": "7225.705291"
+        },
+        {
+          "candle_timestamp_ms": 1796251500000,
+          "available_at_ms": 1796251560000,
+          "elapsed_minutes": 99.38333333333334,
+          "close": 173.14,
+          "observed_return": 0.0037683343961967264,
+          "base_volume": "6841"
+        },
+        {
+          "candle_timestamp_ms": 1796251560000,
+          "available_at_ms": 1796251620000,
+          "elapsed_minutes": 100.38333333333334,
+          "close": 173.0,
+          "observed_return": 0.0029566931416313835,
+          "base_volume": "2348"
+        },
+        {
+          "candle_timestamp_ms": 1796251620000,
+          "available_at_ms": 1796251680000,
+          "elapsed_minutes": 101.38333333333334,
+          "close": 172.969,
+          "observed_return": 0.0027769725781203736,
+          "base_volume": "2921.117104"
+        },
+        {
+          "candle_timestamp_ms": 1796251680000,
+          "available_at_ms": 1796251740000,
+          "elapsed_minutes": 102.38333333333334,
+          "close": 172.6456,
+          "observed_return": 0.0009020812800741851,
+          "base_volume": "8258"
+        },
+        {
+          "candle_timestamp_ms": 1796251740000,
+          "available_at_ms": 1796251800000,
+          "elapsed_minutes": 103.38333333333334,
+          "close": 172.476,
+          "observed_return": -8.116412545655649e-05,
+          "base_volume": "1231"
+        },
+        {
+          "candle_timestamp_ms": 1796251800000,
+          "available_at_ms": 1796251860000,
+          "elapsed_minutes": 104.38333333333334,
+          "close": 172.0901,
+          "observed_return": -0.002318395269291007,
+          "base_volume": "24513"
+        },
+        {
+          "candle_timestamp_ms": 1796251860000,
+          "available_at_ms": 1796251920000,
+          "elapsed_minutes": 105.38333333333334,
+          "close": 171.8,
+          "observed_return": -0.004000231897501316,
+          "base_volume": "5597.098833"
+        },
+        {
+          "candle_timestamp_ms": 1796251920000,
+          "available_at_ms": 1796251980000,
+          "elapsed_minutes": 106.38333333333334,
+          "close": 171.6637,
+          "observed_return": -0.0047904226331961786,
+          "base_volume": "15430.099162"
+        },
+        {
+          "candle_timestamp_ms": 1796251980000,
+          "available_at_ms": 1796252040000,
+          "elapsed_minutes": 107.38333333333334,
+          "close": 171.85,
+          "observed_return": -0.0037103600208708842,
+          "base_volume": "3155"
+        },
+        {
+          "candle_timestamp_ms": 1796252040000,
+          "available_at_ms": 1796252100000,
+          "elapsed_minutes": 108.38333333333334,
+          "close": 171.95,
+          "observed_return": -0.003130616267609798,
+          "base_volume": "4200"
+        },
+        {
+          "candle_timestamp_ms": 1796252100000,
+          "available_at_ms": 1796252160000,
+          "elapsed_minutes": 109.38333333333334,
+          "close": 172.3001,
+          "observed_return": -0.0011009333874428817,
+          "base_volume": "8757"
+        },
+        {
+          "candle_timestamp_ms": 1796252160000,
+          "available_at_ms": 1796252220000,
+          "elapsed_minutes": 110.38333333333334,
+          "close": 172.7,
+          "observed_return": 0.0012174618818481253,
+          "base_volume": "2423.42"
+        },
+        {
+          "candle_timestamp_ms": 1796252220000,
+          "available_at_ms": 1796252280000,
+          "elapsed_minutes": 111.38333333333334,
+          "close": 172.54,
+          "observed_return": 0.000289871876630432,
+          "base_volume": "3024"
+        },
+        {
+          "candle_timestamp_ms": 1796252280000,
+          "available_at_ms": 1796252340000,
+          "elapsed_minutes": 112.38333333333334,
+          "close": 172.44,
+          "observed_return": -0.00028987187663054303,
+          "base_volume": "3624.504032"
+        },
+        {
+          "candle_timestamp_ms": 1796252340000,
+          "available_at_ms": 1796252400000,
+          "elapsed_minutes": 113.38333333333334,
+          "close": 172.35,
+          "observed_return": -0.0008116412545655649,
+          "base_volume": "1924.698677"
+        },
+        {
+          "candle_timestamp_ms": 1796252400000,
+          "available_at_ms": 1796252460000,
+          "elapsed_minutes": 114.38333333333334,
+          "close": 172.79,
+          "observed_return": 0.0017392312597830362,
+          "base_volume": "5910"
+        },
+        {
+          "candle_timestamp_ms": 1796252460000,
+          "available_at_ms": 1796252520000,
+          "elapsed_minutes": 115.38333333333334,
+          "close": 172.55,
+          "observed_return": 0.00034784625195660723,
+          "base_volume": "4287.15"
+        },
+        {
+          "candle_timestamp_ms": 1796252520000,
+          "available_at_ms": 1796252580000,
+          "elapsed_minutes": 116.38333333333334,
+          "close": 172.73,
+          "observed_return": 0.001391385007826429,
+          "base_volume": "1095"
+        },
+        {
+          "candle_timestamp_ms": 1796252580000,
+          "available_at_ms": 1796252640000,
+          "elapsed_minutes": 117.38333333333334,
+          "close": 172.78,
+          "observed_return": 0.001681256884457083,
+          "base_volume": "1860"
+        },
+        {
+          "candle_timestamp_ms": 1796252640000,
+          "available_at_ms": 1796252700000,
+          "elapsed_minutes": 118.38333333333334,
+          "close": 172.01,
+          "observed_return": -0.002782770015653191,
+          "base_volume": "23717"
+        },
+        {
+          "candle_timestamp_ms": 1796252700000,
+          "available_at_ms": 1796252760000,
+          "elapsed_minutes": 119.38333333333334,
+          "close": 172.0,
+          "observed_return": -0.002840744390979255,
+          "base_volume": "3300"
+        },
+        {
+          "candle_timestamp_ms": 1796252760000,
+          "available_at_ms": 1796252820000,
+          "elapsed_minutes": 120.38333333333334,
+          "close": 171.77,
+          "observed_return": -0.00417415502347962,
+          "base_volume": "7303"
+        },
+        {
+          "candle_timestamp_ms": 1796252820000,
+          "available_at_ms": 1796252880000,
+          "elapsed_minutes": 121.38333333333334,
+          "close": 171.35,
+          "observed_return": -0.0066090787871762036,
+          "base_volume": "11327"
+        },
+        {
+          "candle_timestamp_ms": 1796252880000,
+          "available_at_ms": 1796252940000,
+          "elapsed_minutes": 122.38333333333334,
+          "close": 171.3558,
+          "observed_return": -0.006575453649487084,
+          "base_volume": "11998"
+        },
+        {
+          "candle_timestamp_ms": 1796252940000,
+          "available_at_ms": 1796253000000,
+          "elapsed_minutes": 123.38333333333334,
+          "close": 171.29,
+          "observed_return": -0.006956925039132811,
+          "base_volume": "6811"
+        },
+        {
+          "candle_timestamp_ms": 1796253000000,
+          "available_at_ms": 1796253060000,
+          "elapsed_minutes": 124.38333333333334,
+          "close": 171.5,
+          "observed_return": -0.0057394631572845745,
+          "base_volume": "8139.023228"
+        },
+        {
+          "candle_timestamp_ms": 1796253060000,
+          "available_at_ms": 1796253120000,
+          "elapsed_minutes": 125.38333333333334,
+          "close": 171.02,
+          "observed_return": -0.008522233172937543,
+          "base_volume": "4718.029031"
+        },
+        {
+          "candle_timestamp_ms": 1796253120000,
+          "available_at_ms": 1796253180000,
+          "elapsed_minutes": 126.38333333333334,
+          "close": 171.2,
+          "observed_return": -0.007478694417067722,
+          "base_volume": "14698"
+        },
+        {
+          "candle_timestamp_ms": 1796253180000,
+          "available_at_ms": 1796253240000,
+          "elapsed_minutes": 127.38333333333334,
+          "close": 171.1988,
+          "observed_return": -0.007485651342106769,
+          "base_volume": "6094"
+        },
+        {
+          "candle_timestamp_ms": 1796253240000,
+          "available_at_ms": 1796253300000,
+          "elapsed_minutes": 128.38333333333333,
+          "close": 171.0,
+          "observed_return": -0.008638181923589783,
+          "base_volume": "12820"
+        },
+        {
+          "candle_timestamp_ms": 1796253300000,
+          "available_at_ms": 1796253360000,
+          "elapsed_minutes": 129.38333333333333,
+          "close": 171.47,
+          "observed_return": -0.005913386283262878,
+          "base_volume": "9233.325249"
+        },
+        {
+          "candle_timestamp_ms": 1796253360000,
+          "available_at_ms": 1796253420000,
+          "elapsed_minutes": 130.38333333333333,
+          "close": 171.66,
+          "observed_return": -0.004811873152066881,
+          "base_volume": "2229"
+        },
+        {
+          "candle_timestamp_ms": 1796253420000,
+          "available_at_ms": 1796253480000,
+          "elapsed_minutes": 131.38333333333333,
+          "close": 171.82,
+          "observed_return": -0.003884283146849188,
+          "base_volume": "5678.01"
+        },
+        {
+          "candle_timestamp_ms": 1796253480000,
+          "available_at_ms": 1796253540000,
+          "elapsed_minutes": 132.38333333333333,
+          "close": 171.58,
+          "observed_return": -0.005275668154675617,
+          "base_volume": "2552"
+        },
+        {
+          "candle_timestamp_ms": 1796253540000,
+          "available_at_ms": 1796253600000,
+          "elapsed_minutes": 133.38333333333333,
+          "close": 171.4,
+          "observed_return": -0.0063192069105455495,
+          "base_volume": "2019.283255"
+        },
+        {
+          "candle_timestamp_ms": 1796253600000,
+          "available_at_ms": 1796253660000,
+          "elapsed_minutes": 134.38333333333333,
+          "close": 171.6,
+          "observed_return": -0.005159719404023488,
+          "base_volume": "758"
+        },
+        {
+          "candle_timestamp_ms": 1796253660000,
+          "available_at_ms": 1796253720000,
+          "elapsed_minutes": 135.38333333333333,
+          "close": 171.557,
+          "observed_return": -0.005409009217925753,
+          "base_volume": "1359"
+        },
+        {
+          "candle_timestamp_ms": 1796253720000,
+          "available_at_ms": 1796253780000,
+          "elapsed_minutes": 136.38333333333333,
+          "close": 171.55,
+          "observed_return": -0.00544959128065392,
+          "base_volume": "979"
+        },
+        {
+          "candle_timestamp_ms": 1796253780000,
+          "available_at_ms": 1796253840000,
+          "elapsed_minutes": 137.38333333333333,
+          "close": 171.6,
+          "observed_return": -0.005159719404023488,
+          "base_volume": "779"
+        },
+        {
+          "candle_timestamp_ms": 1796253840000,
+          "available_at_ms": 1796253900000,
+          "elapsed_minutes": 138.38333333333333,
+          "close": 171.4701,
+          "observed_return": -0.005912806539509541,
+          "base_volume": "1193"
+        },
+        {
+          "candle_timestamp_ms": 1796253900000,
+          "available_at_ms": 1796253960000,
+          "elapsed_minutes": 139.38333333333333,
+          "close": 171.49,
+          "observed_return": -0.005797437532610639,
+          "base_volume": "2441.295978"
+        },
+        {
+          "candle_timestamp_ms": 1796253960000,
+          "available_at_ms": 1796254020000,
+          "elapsed_minutes": 140.38333333333333,
+          "close": 171.36,
+          "observed_return": -0.006551104411849917,
+          "base_volume": "4268.728126"
+        },
+        {
+          "candle_timestamp_ms": 1796254020000,
+          "available_at_ms": 1796254080000,
+          "elapsed_minutes": 141.38333333333333,
+          "close": 171.23,
+          "observed_return": -0.007304771291089418,
+          "base_volume": "1633"
+        },
+        {
+          "candle_timestamp_ms": 1796254080000,
+          "available_at_ms": 1796254140000,
+          "elapsed_minutes": 142.38333333333333,
+          "close": 171.39,
+          "observed_return": -0.006377181285871725,
+          "base_volume": "2432"
+        },
+        {
+          "candle_timestamp_ms": 1796254140000,
+          "available_at_ms": 1796254200000,
+          "elapsed_minutes": 143.38333333333333,
+          "close": 171.23,
+          "observed_return": -0.007304771291089418,
+          "base_volume": "3595.093393"
+        },
+        {
+          "candle_timestamp_ms": 1796254200000,
+          "available_at_ms": 1796254260000,
+          "elapsed_minutes": 144.38333333333333,
+          "close": 171.4422,
+          "observed_return": -0.0060745550466693166,
+          "base_volume": "1534"
+        },
+        {
+          "candle_timestamp_ms": 1796254260000,
+          "available_at_ms": 1796254320000,
+          "elapsed_minutes": 145.38333333333333,
+          "close": 171.51,
+          "observed_return": -0.00568148878195851,
+          "base_volume": "4427"
+        },
+        {
+          "candle_timestamp_ms": 1796254320000,
+          "available_at_ms": 1796254380000,
+          "elapsed_minutes": 146.38333333333333,
+          "close": 171.98,
+          "observed_return": -0.0029566931416314945,
+          "base_volume": "1406.807315"
+        },
+        {
+          "candle_timestamp_ms": 1796254380000,
+          "available_at_ms": 1796254440000,
+          "elapsed_minutes": 147.38333333333333,
+          "close": 171.7845,
+          "observed_return": -0.004090092179256821,
+          "base_volume": "2538"
+        },
+        {
+          "candle_timestamp_ms": 1796254440000,
+          "available_at_ms": 1796254500000,
+          "elapsed_minutes": 148.38333333333333,
+          "close": 171.8,
+          "observed_return": -0.004000231897501316,
+          "base_volume": "2843"
+        },
+        {
+          "candle_timestamp_ms": 1796254500000,
+          "available_at_ms": 1796254560000,
+          "elapsed_minutes": 149.38333333333333,
+          "close": 171.8,
+          "observed_return": -0.004000231897501316,
+          "base_volume": "623"
+        },
+        {
+          "candle_timestamp_ms": 1796254560000,
+          "available_at_ms": 1796254620000,
+          "elapsed_minutes": 150.38333333333333,
+          "close": 171.9,
+          "observed_return": -0.00342048814424023,
+          "base_volume": "2399"
+        },
+        {
+          "candle_timestamp_ms": 1796254620000,
+          "available_at_ms": 1796254680000,
+          "elapsed_minutes": 151.38333333333333,
+          "close": 171.97,
+          "observed_return": -0.0030146675169575587,
+          "base_volume": "4116"
+        },
+        {
+          "candle_timestamp_ms": 1796254680000,
+          "available_at_ms": 1796254740000,
+          "elapsed_minutes": 152.38333333333333,
+          "close": 171.7492,
+          "observed_return": -0.004294741724158002,
+          "base_volume": "3130"
+        },
+        {
+          "candle_timestamp_ms": 1796254740000,
+          "available_at_ms": 1796254800000,
+          "elapsed_minutes": 153.38333333333333,
+          "close": 171.7155,
+          "observed_return": -0.004490115369007008,
+          "base_volume": "1612"
+        },
+        {
+          "candle_timestamp_ms": 1796254800000,
+          "available_at_ms": 1796254860000,
+          "elapsed_minutes": 154.38333333333333,
+          "close": 171.69,
+          "observed_return": -0.0046379500260885775,
+          "base_volume": "3573.48902"
+        },
+        {
+          "candle_timestamp_ms": 1796254860000,
+          "available_at_ms": 1796254920000,
+          "elapsed_minutes": 155.38333333333333,
+          "close": 171.7938,
+          "observed_return": -0.004036176010203563,
+          "base_volume": "807"
+        },
+        {
+          "candle_timestamp_ms": 1796254920000,
+          "available_at_ms": 1796254980000,
+          "elapsed_minutes": 156.38333333333333,
+          "close": 171.89,
+          "observed_return": -0.0034784625195665164,
+          "base_volume": "1216"
+        },
+        {
+          "candle_timestamp_ms": 1796254980000,
+          "available_at_ms": 1796255040000,
+          "elapsed_minutes": 157.38333333333333,
+          "close": 171.8494,
+          "observed_return": -0.0037138384833903526,
+          "base_volume": "4652"
+        },
+        {
+          "candle_timestamp_ms": 1796255040000,
+          "available_at_ms": 1796255100000,
+          "elapsed_minutes": 158.38333333333333,
+          "close": 171.9,
+          "observed_return": -0.00342048814424023,
+          "base_volume": "2055"
+        },
+        {
+          "candle_timestamp_ms": 1796255100000,
+          "available_at_ms": 1796255160000,
+          "elapsed_minutes": 159.38333333333333,
+          "close": 172.354,
+          "observed_return": -0.0007884515044349616,
+          "base_volume": "6262"
+        },
+        {
+          "candle_timestamp_ms": 1796255160000,
+          "available_at_ms": 1796255220000,
+          "elapsed_minutes": 160.38333333333333,
+          "close": 172.1,
+          "observed_return": -0.002261000637718169,
+          "base_volume": "3099"
+        },
+        {
+          "candle_timestamp_ms": 1796255220000,
+          "available_at_ms": 1796255280000,
+          "elapsed_minutes": 161.38333333333333,
+          "close": 172.0908,
+          "observed_return": -0.0023143370630182014,
+          "base_volume": "4632"
+        },
+        {
+          "candle_timestamp_ms": 1796255280000,
+          "available_at_ms": 1796255340000,
+          "elapsed_minutes": 162.38333333333333,
+          "close": 172.12,
+          "observed_return": -0.0021450518870659296,
+          "base_volume": "2644"
+        },
+        {
+          "candle_timestamp_ms": 1796255340000,
+          "available_at_ms": 1796255400000,
+          "elapsed_minutes": 163.38333333333333,
+          "close": 172.09,
+          "observed_return": -0.0023189750130442333,
+          "base_volume": "1334"
+        },
+        {
+          "candle_timestamp_ms": 1796255400000,
+          "available_at_ms": 1796255460000,
+          "elapsed_minutes": 164.38333333333333,
+          "close": 172.0,
+          "observed_return": -0.002840744390979255,
+          "base_volume": "4028"
+        },
+        {
+          "candle_timestamp_ms": 1796255460000,
+          "available_at_ms": 1796255520000,
+          "elapsed_minutes": 165.38333333333333,
+          "close": 171.95,
+          "observed_return": -0.003130616267609798,
+          "base_volume": "546.09215"
+        },
+        {
+          "candle_timestamp_ms": 1796255520000,
+          "available_at_ms": 1796255580000,
+          "elapsed_minutes": 166.38333333333333,
+          "close": 172.05,
+          "observed_return": -0.002550872514348601,
+          "base_volume": "1395"
+        },
+        {
+          "candle_timestamp_ms": 1796255580000,
+          "available_at_ms": 1796255640000,
+          "elapsed_minutes": 167.38333333333333,
+          "close": 172.0,
+          "observed_return": -0.002840744390979255,
+          "base_volume": "393.999744"
+        },
+        {
+          "candle_timestamp_ms": 1796255640000,
+          "available_at_ms": 1796255700000,
+          "elapsed_minutes": 168.38333333333333,
+          "close": 171.95,
+          "observed_return": -0.003130616267609798,
+          "base_volume": "734.017436"
+        },
+        {
+          "candle_timestamp_ms": 1796255700000,
+          "available_at_ms": 1796255760000,
+          "elapsed_minutes": 169.38333333333333,
+          "close": 171.86,
+          "observed_return": -0.003652385645544598,
+          "base_volume": "589"
+        },
+        {
+          "candle_timestamp_ms": 1796255760000,
+          "available_at_ms": 1796255820000,
+          "elapsed_minutes": 170.38333333333333,
+          "close": 171.9885,
+          "observed_return": -0.002907414922604379,
+          "base_volume": "3355"
+        },
+        {
+          "candle_timestamp_ms": 1796255820000,
+          "available_at_ms": 1796255880000,
+          "elapsed_minutes": 171.38333333333333,
+          "close": 171.8,
+          "observed_return": -0.004000231897501316,
+          "base_volume": "8528.290953"
+        },
+        {
+          "candle_timestamp_ms": 1796255880000,
+          "available_at_ms": 1796255940000,
+          "elapsed_minutes": 172.38333333333333,
+          "close": 171.79,
+          "observed_return": -0.0040582062728274915,
+          "base_volume": "725"
+        },
+        {
+          "candle_timestamp_ms": 1796255940000,
+          "available_at_ms": 1796256000000,
+          "elapsed_minutes": 173.38333333333333,
+          "close": 171.6,
+          "observed_return": -0.005159719404023488,
+          "base_volume": "2350"
+        },
+        {
+          "candle_timestamp_ms": 1796256000000,
+          "available_at_ms": 1796256060000,
+          "elapsed_minutes": 174.38333333333333,
+          "close": 171.7362,
+          "observed_return": -0.004370108412081963,
+          "base_volume": "665"
+        },
+        {
+          "candle_timestamp_ms": 1796256060000,
+          "available_at_ms": 1796256120000,
+          "elapsed_minutes": 175.38333333333333,
+          "close": 172.02,
+          "observed_return": -0.0027247956403270157,
+          "base_volume": "3933"
+        },
+        {
+          "candle_timestamp_ms": 1796256120000,
+          "available_at_ms": 1796256180000,
+          "elapsed_minutes": 176.38333333333333,
+          "close": 172.0,
+          "observed_return": -0.002840744390979255,
+          "base_volume": "3285"
+        },
+        {
+          "candle_timestamp_ms": 1796256180000,
+          "available_at_ms": 1796256240000,
+          "elapsed_minutes": 177.38333333333333,
+          "close": 172.0,
+          "observed_return": -0.002840744390979255,
+          "base_volume": "1746"
+        },
+        {
+          "candle_timestamp_ms": 1796256240000,
+          "available_at_ms": 1796256300000,
+          "elapsed_minutes": 178.38333333333333,
+          "close": 172.0075,
+          "observed_return": -0.0027972636094847347,
+          "base_volume": "2050"
+        },
+        {
+          "candle_timestamp_ms": 1796256300000,
+          "available_at_ms": 1796256360000,
+          "elapsed_minutes": 179.38333333333333,
+          "close": 172.0,
+          "observed_return": -0.002840744390979255,
+          "base_volume": "4913"
+        }
+      ],
+      "observation_count": 177,
+      "expected_slots_from_first": 177,
+      "missing_slots_from_first": 0,
+      "first_observed_return": -0.006493130036523853,
+      "horizon_observed_return": -0.002840744390979255,
+      "fixed_hold_close_to_close_return": 0.003676256054151894,
       "trade_generated": false,
       "execution_validated": false,
       "trade_blockers": [
